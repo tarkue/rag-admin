@@ -111,6 +111,7 @@ export function DocumentsTable({
         <div className="search-field">
           <Search size={17} />
           <Input
+            className="pl-[38px] pr-[30px]"
             aria-label="Поиск документов"
             placeholder="Найти документ, автора или ключевое слово…"
             value={search}
